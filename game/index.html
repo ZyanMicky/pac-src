@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lantern of Blackwood Manor — a point and click mystery</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #14100c;
+    height: 100%;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  #stage {
+    position: relative;
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: min(100vh, calc(100vw * 9 / 16));
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: #1c1410;
+  }
+  #hint {
+    position: absolute;
+    left: 10px;
+    bottom: 8px;
+    color: rgba(242, 227, 198, 0.55);
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    pointer-events: none;
+  }
+</style>
+</head>
+<body>
+  <div id="stage">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div id="hint">click to walk &amp; use · Tab cycles hotspots · 1–6 inventory · M mute · R restart</div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
